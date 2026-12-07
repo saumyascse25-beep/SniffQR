@@ -1,0 +1,1 @@
+export function parseUpi(value){if(!/^upi:\/\/pay\?/i.test(value))return null;const q=new URLSearchParams(value.slice(value.indexOf('?')+1));return {vpa:q.get('pa')||'',name:q.get('pn')||'',amount:q.get('am')||'',note:q.get('tn')||'',currency:q.get('cu')||'INR'};}
