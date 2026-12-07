@@ -9,7 +9,8 @@
 - UPI `upi://pay` field parsing. SniffQR displays the payee, VPA, amount, and note, and warns that QR scanning is for paying, not receiving.
 - A risk score, verdict, plain-language explanations, recommendation, copy action, and confirmation before opening any link.
 - Optional serverless checks for domain registration age, Google Safe Browsing, and shortened-link destinations. These run only after an explicit confirmation in the app.
-- Local-only recent checks, scam awareness cards, responsive layout, and dark mode.
+- Local-only recent checks, scam awareness cards, responsive layout, dark mode, and English/Hindi interface.
+- Copyable and downloadable scan reports.
 - No login, database, or server-side scan history.
 
 ## Tech stack
@@ -48,7 +49,7 @@ Basic scans are analyzed in the browser and history is stored in this browser's 
 
 ## Deployment and demo
 
-The project is configured for Vercel's Vite build and `/api` functions. No deployment account or public URL has been configured in this workspace. After deployment, add the public demo URL here. A demo video should show a normal link, a lookalike warning, an uploaded QR, and a UPI payment QR warning.
+The project is configured for Vercel's Vite build and `/api` functions. Live demo: https://sniff-qr.vercel.app/ (Vercel deployment). A demo video should show a normal link, a lookalike warning, an uploaded QR, and a UPI payment QR warning.
 
 ## Project abstract
 
